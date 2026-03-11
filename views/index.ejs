@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/stylesheets/style.css">
+  <script src="http://cdn.tailwindcss.com"></script>
+  <title>Document</title>
+</head>
+
+<body>
+<div class="flex justify-center items-center bg-zinc-900 p-10">
+  <h1 class="text-5xl text-white">
+    User Profile Manager
+  </h1>
+  <img 
+    src="https://cdn-icons-png.flaticon.com/512/9187/9187604.png" 
+    alt="logo"
+    class="h-12 ml-4"
+  />
+</div>
+
+
+  <div class="w-full h-full bg-zinc-900 p-10 text-white ">
+    <div class="nav mb-10 text-blue-400">
+  
+      <a class="underline " href="/read"> Read Users--> </a>
+    </div>
+    <h1 class="text-3xl tracking-tighter mb-3">Create User</h1>
+    <form action="/create" method="POST">
+      <input class="px-5 py-2 border-2 bg-transparent border-zinc outline-none rounded-lg bg-transparent" type="text"
+        name="name" placeholder="name">
+      <input class="px-5 py-2 border-2 bg-transparent border-zinc outline-none rounded-lg bg-transparent" type="text"
+        name="email" placeholder="email">
+      <input class="px-5 py-2 border-2 bg-transparent border-zinc outline-none rounded-lg bg-transparent" type="text"
+        name="image" placeholder="image URL">
+
+      <input class="px-3 py-2 bg-blue-500 rounded-lg ml-3" type="submit" value="create user">
+
+    </form>
+  </div>
+</body>
+
+</html>
